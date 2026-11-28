@@ -331,7 +331,7 @@ every time, which is what makes a 16-city world testable at all.
 
 ## 🚀 Quick Start
 
-**Node 22+** and a browser with WebGPU. Chrome on macOS provides one over Metal.
+**Node 22.12+** and a browser with WebGPU. Chrome on macOS provides one over Metal.
 
 ```sh
 npm install
