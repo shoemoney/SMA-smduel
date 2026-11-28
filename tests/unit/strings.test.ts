@@ -34,7 +34,8 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { extname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import ts from 'typescript';
+// TypeScript 7's native compiler has no JavaScript AST API.
+import ts from '@typescript/typescript6';
 import { describe, expect, it, vi } from 'vitest';
 
 import { MissingStringParamError, UnknownStringIdError, cityName, facilityName, t } from '@/ui/strings';

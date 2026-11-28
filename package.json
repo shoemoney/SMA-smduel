@@ -14,6 +14,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.0.0",
+    "@typescript/typescript6": "^6.0.2",
     "@webgpu/types": "^0.1.60",
     "ajv": "^8.17.1",
     "fake-indexeddb": "^6.0.0",
